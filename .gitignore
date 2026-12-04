@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.pytest_tmp/
+.mlh/
+*.egg-info/
+dist/
+.env
+.env.*
+!.env.example

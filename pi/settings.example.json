@@ -1,0 +1,19 @@
+{
+  "packages": [
+    "npm:pi-subagents",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@gotgenes/pi-permission-system",
+    "npm:pi-lens"
+  ],
+  "subagents": {
+    "defaultInheritGlobalContext": true,
+    "agentOverrides": {
+      "code-reviewer": {
+        "acceptanceRole": "read-only"
+      },
+      "reviewer": {
+        "acceptanceRole": "read-only"
+      }
+    }
+  }
+}

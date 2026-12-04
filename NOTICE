@@ -1,0 +1,9 @@
+Agent Harness contains work maintained by mixidota2.
+
+skills/consulting-slide includes material carrying:
+Copyright (c) 2026 Carnot AI Inc.
+MIT License — the original notice is preserved at skills/consulting-slide/LICENSE.
+Do not remove that notice or attribute all of this directory solely to mixidota2.
+
+Pi and cloud SDK dependencies are installed separately under their own licenses.
+The private repositories' Git histories, runtime sessions, credentials and evaluation transcripts are not part of this distribution.

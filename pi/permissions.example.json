@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/gotgenes/pi-packages/main/packages/pi-permission-system/schemas/permissions.schema.json",
+  "doublePressToConfirm": false,
+  "permission": {
+    "*": "ask",
+    "read": "allow",
+    "grep": "allow",
+    "find": "allow",
+    "ls": "allow",
+    "path": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.env.example": "allow",
+      "~/.ssh/*": "deny",
+      "~/.aws/*": "deny",
+      "~/.config/gcloud/*": "deny"
+    },
+    "external_directory_read": {
+      "*": "ask"
+    },
+    "external_directory_write": {
+      "*": "ask"
+    },
+    "bash": {
+      "*": "ask"
+    }
+  }
+}

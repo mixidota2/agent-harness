@@ -1,12 +1,12 @@
 # Agent Harness
 
-Pi extensions, reusable agent skills, and a CLI for reproducible machine-learning experiments. Use each part independently.
+Pi extensions, reusable agent skills, and an autoresearch-style ML harness for coding agents to explore different approaches and iterate through implementation, experiments, evaluation, and improvement. Use each part independently.
 
 | Directory | Contents |
 | --- | --- |
 | [pi](pi/README.md) | Eight extensions: harness improvement, verification gate, safety guard, design planning, autonomous loops, tk handoff, web tools, compact output |
 | [skills](skills) | Python/ADK design, Design Docs, technical surveys, Japanese writing, artifact cleanup, iterative improvement, slides, handoff, Pi development |
-| [ml-harness](ml-harness/README.md) | Dataset/code snapshots, fixed evaluation protocols, runs, comparisons, adoption, and research handoff |
+| [ml-harness](ml-harness/README.md) | Agent-driven ML experiment loops: explore approaches, compare scores, improve candidates, and integrate promising results |
 
 ## Pi and skills
 
